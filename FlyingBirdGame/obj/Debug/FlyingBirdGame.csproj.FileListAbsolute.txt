@@ -1,0 +1,10 @@
+C:\Users\FIRAT YUNUS\source\repos\FlyingBirdGame\FlyingBirdGame\obj\Debug\FlyingBirdGame.csproj.AssemblyReference.cache
+C:\Users\FIRAT YUNUS\source\repos\FlyingBirdGame\FlyingBirdGame\obj\Debug\FlyingBirdGame.Properties.Resources.resources
+C:\Users\FIRAT YUNUS\source\repos\FlyingBirdGame\FlyingBirdGame\obj\Debug\FlyingBirdGame.csproj.GenerateResource.cache
+C:\Users\FIRAT YUNUS\source\repos\FlyingBirdGame\FlyingBirdGame\obj\Debug\FlyingBirdGame.csproj.CoreCompileInputs.cache
+C:\Users\FIRAT YUNUS\source\repos\FlyingBirdGame\FlyingBirdGame\bin\Debug\FlyingBirdGame.exe.config
+C:\Users\FIRAT YUNUS\source\repos\FlyingBirdGame\FlyingBirdGame\bin\Debug\FlyingBirdGame.exe
+C:\Users\FIRAT YUNUS\source\repos\FlyingBirdGame\FlyingBirdGame\bin\Debug\FlyingBirdGame.pdb
+C:\Users\FIRAT YUNUS\source\repos\FlyingBirdGame\FlyingBirdGame\obj\Debug\FlyingBirdGame.exe
+C:\Users\FIRAT YUNUS\source\repos\FlyingBirdGame\FlyingBirdGame\obj\Debug\FlyingBirdGame.pdb
+C:\Users\FIRAT YUNUS\source\repos\FlyingBirdGame\FlyingBirdGame\obj\Debug\FlyingBirdGame.exe.config
